@@ -1,0 +1,16 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Project specific
+API_keys.txt
+*.log
+
+# Workspace/IDE
+.vscode/
+.idea/
+.gemini/
+.agents/
+
+# If any .env is accidentally placed in root
+.env
